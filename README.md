@@ -107,7 +107,3 @@ can transform food delivery data into actionable business
 insights. It helps businesses understand customer behaviour,
 food preferences and operational performance.
 
-## Disclaimer
-
-This project is created for educational and portfolio
-purposes.
