@@ -58,14 +58,17 @@ Based on the Food Performance Analysis dashboard:
 - Food Type
 - Restaurant Type
 
-
 ## Dashboard 1: Food Delivery Overview
 
-![Food Delivery Overview](03_Images/Omato_Dashboard%281%29.webp)
+![Food Delivery Overview](03_Images/Omato_Dashboard.PNG)
+
+This dashboard provides an overview of food delivery performance, popular food items, payment preferences, monthly transactions and delivery status.
 
 ## Dashboard 2: Food Performance Analysis
 
-![Food Performance Analysis](03_Images/Bottom%20Analysis_Dashboard%281%29.webp)
+![Food Performance Analysis](03_Images/Bottom%20Analysis_Dashboard.PNG)
+
+This dashboard highlights low-performing food items, monthly quantity trends and customer membership analysis.
 
 ## Key Insights
 
